@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.env
+venv/
+
+results/
+data/
+processed_dataset/
+static/results/
+dooone/
+zahgasy/
+sary/
+sary test/
+static/uploads/
+*.jpg
+*.jpeg
+*.png
+
+# models local
+*.h5

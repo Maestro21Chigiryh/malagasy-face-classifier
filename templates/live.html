@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prédiction en Direct</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Mise à jour du lien de retour -->
+        <a href="{{ url_for('home') }}" class="nav-link-back">← Retour à l'accueil</a>
+
+        <h1><h1>Qui est Malagasy?</h1></h1>
+        <p>Votre webcam est activée. Le modèle analyse le flux vidéo en temps réel.</p>
+        
+        <div class="video-container">
+            <img src="{{ url_for('video_feed') }}" width="80%" alt="Flux Vidéo">
+        </div>
+    </div>
+</body>
+</html>

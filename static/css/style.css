@@ -1,0 +1,155 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h1 {
+    color: #444;
+}
+
+form {
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px dashed #ccc;
+    border-radius: 5px;
+    background-color: #fafafa;
+}
+
+input[type="file"] {
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.flash {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border: 1px solid #f5c6cb;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+.results {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.image-box {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+}
+
+.image-box h2 {
+    font-size: 1.2em;
+    color: #555;
+}
+
+.image-box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* ... Styles existants ... */
+
+.mode-selection {
+    margin-bottom: 20px;
+}
+
+.nav-button, .nav-link {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+}
+
+.nav-button:hover, .nav-link:hover {
+    background-color: #218838;
+}
+
+.nav-link {
+    margin-top: 20px;
+    background-color: #6c757d;
+}
+
+.nav-link:hover {
+     background-color: #5a6268;
+}
+
+.video-container {
+    margin-top: 20px;
+    border: 2px solid #ddd;
+    background-color: #000;
+    display: inline-block;
+    line-height: 0;
+}
+
+/* ... Styles existants ... */
+
+.choice-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Espace entre les boutons */
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.choice-button {
+    font-size: 1.4em;
+    padding: 25px 50px;
+    min-width: 300px;
+    text-align: center;
+}
+
+.nav-link-back {
+    display: block;
+    text-align: left;
+    margin-bottom: 20px;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-link-back:hover {
+    text-decoration: underline;
+}

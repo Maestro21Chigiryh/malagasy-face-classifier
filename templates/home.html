@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classificateur Malgache - Accueil</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Qui est Malagasy?</h1>
+        <p>Veuillez choisir votre mode de détéction</p>
+
+        <div class="choice-container">
+            <!-- Lien vers la page de prédiction sur photo -->
+            <a href="{{ url_for('predict_photo') }}" class="nav-button choice-button">
+                 Photo
+            </a>
+            
+            <!-- Lien vers la page de prédiction en direct -->
+            <a href="{{ url_for('live') }}" class="nav-button choice-button">
+                Live
+            </a>
+        </div>
+    </div>
+</body>
+</html>

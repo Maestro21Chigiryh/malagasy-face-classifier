@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prédiction sur Photo</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Ajout du lien de retour -->
+        <a href="{{ url_for('home') }}" class="nav-link-back">← Retour à l'accueil</a>
+
+        <h1>Qui est Malagasy?</h1>
+        <p>Envoyez une image contenant un ou plusieurs visages pour les classifier.</p>
+
+        <!-- Le formulaire POST maintenant vers la route /predict_photo -->
+        <form method="post" action="{{ url_for('predict_photo') }}" enctype="multipart/form-data">
+            <input type="file" name="file" accept="image/png, image/jpeg, image/jpg" required>
+            <button type="submit">Gooo!</button>
+        </form>
+
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                <div class="flash-messages">
+                    {% for message in messages %}
+                        <p class="flash">{{ message }}</p>
+                    {% endfor %}
+                </div>
+            {% endif %}
+        {% endwith %}
+
+        {% if result_image %}
+        <div class="results">
+            <div class="image-box">
+                <h2>Image Originale</h2>
+                <img src="{{ url_for('static', filename='uploads/' + original_image) }}" alt="Image Originale">
+            </div>
+            <div class="image-box">
+                <h2>Résultat de la Prédiction</h2>
+                <img src="{{ url_for('static', filename='results/' + result_image) }}" alt="Image avec Prédiction">
+            </div>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
